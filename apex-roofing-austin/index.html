@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Roofing | Austin, TX — Website Redesign Concept</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --slate: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --accent: #d97706;
+      --accent-dark: #b45309;
+      --star: #f59e0b;
+      --green: #16a34a;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .preview-banner {
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 13px;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .preview-banner strong { color: #fbbf24; }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Header with Google Business Profile Badge */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--navy);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .brand-loc {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .gbp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      box-shadow: 0 1px 2px rgba(15,23,42,0.04);
+    }
+    .gbp-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      color: var(--star);
+    }
+    .gbp-score { font-weight: 800; }
+    .gbp-count { color: var(--muted); font-weight: 500; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline {
+      background: var(--white);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: var(--bg); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #334155 100%);
+      color: var(--white);
+      padding: 64px 0 72px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(251, 191, 36, 0.14);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.4vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .hero p.lead {
+      font-size: 17px;
+      color: #cbd5e1;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
+      color: #e2e8f0;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Quote Form Card */
+    .quote-card {
+      background: var(--white);
+      color: var(--navy);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+    }
+    .quote-card h2 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+    .quote-card .sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .field { margin-bottom: 12px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate);
+      margin-bottom: 5px;
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      background: var(--white);
+      color: var(--navy);
+    }
+    .quote-card .btn-primary {
+      width: 100%;
+      padding: 13px;
+      font-size: 15px;
+      margin-top: 6px;
+    }
+    .form-note {
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    section.alt { background: var(--bg); }
+    .section-head {
+      max-width: 620px;
+      margin-bottom: 36px;
+    }
+    .section-head h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .card-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #fef3c7;
+      color: var(--accent-dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      margin-bottom: 14px;
+      font-size: 18px;
+    }
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Reviews */
+    .review-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+    .review-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+      font-weight: 600;
+    }
+
+    /* Service Area */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .chip {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 36px 0 88px;
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    footer strong { color: var(--white); }
+
+    /* Mobile Sticky Conversion Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      gap: 10px;
+      box-shadow: 0 -6px 20px rgba(15,23,42,0.1);
+    }
+    .mobile-bar .btn { flex: 1; padding: 12px; }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .header-actions .btn-outline { display: none; }
+      .grid-4 { grid-template-columns: 1fr; }
+      .hero { padding: 44px 0 52px; }
+      .mobile-bar { display: flex; }
+      .gbp-badge { font-size: 12px; padding: 5px 11px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    <strong>Redesign Concept Preview</strong> — Mobile-responsive website mockup prepared for <strong>Apex Roofing (Austin, TX)</strong> · Dry-Run Demo
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11l9-7 9 7" />
+            <path d="M5 10v10h14V10" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Apex Roofing</div>
+          <div class="brand-loc">Austin, TX · Residential &amp; Commercial</div>
+        </div>
+      </div>
+
+      <!-- Google Business Profile Rating Badge in Header -->
+      <a href="#reviews" class="gbp-badge" aria-label="Google Business Profile rating 4.1 stars from 32 reviews">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3c-1.08.72-2.45 1.15-4.05 1.15-3.12 0-5.76-2.11-6.7-4.94H1.29v3.09A12 12 0 0 0 12 24z"/>
+          <path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.61H1.29a12 12 0 0 0 0 10.78l4.01-3.09z"/>
+          <path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.61l4.01 3.09c.94-2.83 3.58-4.94 6.7-4.94z"/>
+        </svg>
+        <span class="gbp-score">4.1</span>
+        <span class="gbp-stars" aria-hidden="true">★★★★☆</span>
+        <span class="gbp-count">(32 Google Reviews)</span>
+      </a>
+
+      <div class="header-actions">
+        <a href="tel:+15125550194" class="btn btn-outline">(512) 555-0194</a>
+        <a href="#estimate" class="btn btn-primary">Free Inspection</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Serving Greater Austin, TX</div>
+          <h1>Reliable Roofing Built for Central Texas Weather.</h1>
+          <p class="lead">
+            From emergency hail and storm repairs to complete shingle and metal roof replacements, Apex Roofing protects Austin homes and businesses with honest inspections and clean workmanship.
+          </p>
+          <div class="hero-ctas">
+            <a href="#estimate" class="btn btn-primary">Book Free Roof Inspection</a>
+            <a href="#services" class="btn btn-outline" style="background:rgba(255,255,255,0.08);color:#fff;border-color:rgba(255,255,255,0.22);">Explore Services</a>
+          </div>
+          <div class="trust-strip">
+            <span class="trust-item">★ 4.1 Google Rating (32 Reviews)</span>
+            <span class="trust-item">✓ Same-Week Austin Inspections</span>
+            <span class="trust-item">✓ Insurance Claim Photo Reports</span>
+          </div>
+        </div>
+
+        <div class="quote-card" id="estimate">
+          <h2>Request Your Free Roof Estimate</h2>
+          <p class="sub">Fast mobile booking — get a callback from our Austin crew.</p>
+          <form onsubmit="event.preventDefault(); alert('Concept preview only — no form data submitted.');">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" type="text" placeholder="Jordan Martinez" />
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input id="phone" type="tel" placeholder="(512) 555-0100" />
+            </div>
+            <div class="field">
+              <label for="service">How Can We Help?</label>
+              <select id="service">
+                <option>Free Storm / Hail Inspection</option>
+                <option>Roof Leak Repair</option>
+                <option>Full Roof Replacement</option>
+                <option>Commercial Roofing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="zip">Austin Area ZIP Code</label>
+              <input id="zip" type="text" placeholder="78704" />
+            </div>
+            <button type="submit" class="btn btn-primary">Get My Free Inspection</button>
+            <p class="form-note">No obligation · Local Austin team · Demo preview form</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Roofing Services for Austin Homes &amp; Businesses</h2>
+          <p>Structured for quick mobile browsing so homeowners can find the exact repair or replacement they need in seconds.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card">
+            <div class="card-icon">01</div>
+            <h3>Storm &amp; Hail Repair</h3>
+            <p>Rapid post-storm inspections with clear photo documentation to help you navigate insurance claims smoothly.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">02</div>
+            <h3>Full Roof Replacement</h3>
+            <p>Architectural asphalt shingle and standing-seam metal roofs engineered for Texas heat and high winds.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">03</div>
+            <h3>Leak &amp; Flashing Repair</h3>
+            <p>Targeted diagnostics around vents, valleys, and chimneys to stop interior water damage before it spreads.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">04</div>
+            <h3>Commercial Roofing</h3>
+            <p>TPO, flat roof coatings, and preventative maintenance plans for Austin retail, office, and warehouse spaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="alt">
+      <div class="container">
+        <div class="review-summary">
+          <div>
+            <h2 style="font-size:24px;margin-bottom:4px;">Verified Google Business Profile Trust</h2>
+            <p style="color:var(--muted);font-size:14px;">Live GBP rating and review highlights embedded directly into the header and page body.</p>
+          </div>
+          <div class="gbp-badge" style="font-size:15px;padding:10px 18px;">
+            <span class="gbp-score">4.1 / 5.0</span>
+            <span class="gbp-stars">★★★★☆</span>
+            <span class="gbp-count">32 Google Reviews</span>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="gbp-stars" style="margin-bottom:8px;">★★★★★</div>
+            <p>"Sample review slot: Ready to pull live verified Google Business Profile customer feedback from Austin homeowners."</p>
+            <div class="review-meta">Austin Homeowner · Google Review Slot</div>
+          </div>
+          <div class="card">
+            <div class="gbp-stars" style="margin-bottom:8px;">★★★★★</div>
+            <p>"Sample review slot: Highlights fast storm response, clean job-site cleanup, and transparent inspection pricing."</p>
+            <div class="review-meta">South Austin Client · Google Review Slot</div>
+          </div>
+          <div class="card">
+            <div class="gbp-stars" style="margin-bottom:8px;">★★★★☆</div>
+            <p>"Sample review slot: Direct link to Apex Roofing's Google Business Profile so visitors can verify all 32 reviews."</p>
+            <div class="review-meta">Round Rock Client · Google Review Slot</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Proudly Serving Greater Austin</h2>
+          <p>Local SEO service-area coverage designed to capture high-intent mobile searches across Travis and Williamson counties.</p>
+          <div class="chips">
+            <span class="chip">Austin</span>
+            <span class="chip">Round Rock</span>
+            <span class="chip">Cedar Park</span>
+            <span class="chip">Lakeway</span>
+            <span class="chip">Pflugerville</span>
+            <span class="chip">Westlake</span>
+            <span class="chip">Buda &amp; Kyle</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Apex Roofing</strong> · Austin, TX · Concept Redesign Mockup</div>
+      <div>Prepared for preview review · Demo contact info shown</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+15125550194" class="btn btn-outline">Call Now</a>
+    <a href="#estimate" class="btn btn-primary">Free Inspection</a>
+  </div>
+</body>
+</html>
