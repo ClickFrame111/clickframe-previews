@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Magic Touch Tree Care | Tree Trimming and Removal in Norco, CA</title>
+<meta name="description" content="Redesign concept for Magic Touch Tree Care, Norco, CA. Tree trimming, removal, stump grinding, palm care and landscaping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* MASTER tokens: Magic Touch Tree Care */
+  :root{
+    --forest:#1d3b22;      /* deep canopy green */
+    --forest-2:#274d2c;
+    --leaf:#4f8a2f;        /* logo leaf green */
+    --sun:#f2c230;         /* logo sun yellow, used for the call action */
+    --bark:#5a4632;
+    --paper:#f6f4ec;
+    --paper-2:#ece8da;
+    --ink:#1b2419;
+    --muted:#4d5847;
+    --line:#d6d1bf;
+    --white:#ffffff;
+    --serif:"Bitter", Georgia, "Times New Roman", serif;
+    --sans:"Source Sans 3", "Segoe UI", Roboto, Arial, sans-serif;
+    --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px;
+    --r:6px;
+    --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img,svg{max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0 0 var(--s4);font-weight:700}
+  h1{font-size:clamp(2.3rem,7vw,4.4rem);letter-spacing:-.01em}
+  h2{font-size:clamp(1.7rem,4.5vw,2.6rem)}
+  h3{font-size:1.2rem}
+  p{margin:0 0 var(--s4)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s5)}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+  /* header */
+  .top{background:var(--forest);color:var(--white)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:72px}
+  .brand{display:flex;align-items:center;gap:var(--s3);text-decoration:none}
+  .brand svg{width:44px;height:52px;flex:none}
+  .brand b{font-family:var(--serif);font-weight:800;font-size:1.15rem;display:block;line-height:1.05}
+  .brand span{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#cfe0c4}
+  .top nav{display:none;gap:var(--s5)}
+  .top nav a{text-decoration:none;font-weight:600;color:#e6efe0}
+  .top nav a:hover{color:var(--sun)}
+  .top .call{display:none}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:52px;padding:0 var(--s5);border-radius:var(--r);font-weight:700;text-decoration:none;font-size:1.05rem;border:2px solid transparent;transition:background-color .18s ease, color .18s ease, transform .18s ease}
+  .btn-sun{background:var(--sun);color:#1d2a12}
+  .btn-sun:hover{background:#ffd451}
+  .btn-ghost{border-color:#cfe0c4;color:var(--white)}
+  .btn-ghost:hover{background:var(--forest-2)}
+  .btn:active{transform:translateY(1px)}
+
+  /* hero */
+  .hero{background:var(--forest);color:var(--white);position:relative;overflow:hidden}
+  .hero .wrap{display:grid;gap:var(--s6);padding-top:var(--s6);padding-bottom:var(--s7)}
+  .hero p.lead{font-size:1.15rem;color:#e3ecdc;max-width:34em}
+  .kicker{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;color:var(--sun);margin-bottom:var(--s3)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:var(--s3)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);margin-top:var(--s5);color:#d6e4cf;font-size:.98rem}
+  .hero-meta b{color:var(--white)}
+  .canopy{justify-self:center;width:min(320px,80vw)}
+  .canopy svg{display:block;width:100%;height:auto}
+
+  /* promises strip */
+  .promises{background:var(--paper-2);border-bottom:1px solid var(--line)}
+  .promises ul{list-style:none;margin:0 auto;padding:var(--s4) var(--s5);max-width:var(--max);display:grid;gap:var(--s2) var(--s5)}
+  .promises li{display:flex;gap:var(--s2);align-items:flex-start;font-weight:600}
+  .promises li::before{content:"";flex:none;width:10px;height:10px;margin-top:.45em;background:var(--leaf);border-radius:50% 0 50% 50%;transform:rotate(-45deg)}
+
+  section{padding:var(--s7) 0}
+  .sec-head{max-width:40em;margin-bottom:var(--s6)}
+  .sec-head p{color:var(--muted)}
+
+  /* services: two trade groups, list rows */
+  .groups{display:grid;gap:var(--s6)}
+  .group h3{font-family:var(--serif);font-size:1.45rem;padding-bottom:var(--s3);border-bottom:3px solid var(--leaf);margin-bottom:0}
+  .group.land h3{border-color:var(--bark)}
+  .svc{list-style:none;margin:0;padding:0}
+  .svc li{padding:var(--s3) 0;border-bottom:1px solid var(--line);font-size:1.08rem;display:flex;justify-content:space-between;gap:var(--s4)}
+  .svc li span{color:var(--muted);font-size:.92rem;text-align:right}
+
+  /* who we serve */
+  .serve{background:var(--forest);color:var(--white)}
+  .serve .wrap{display:grid;gap:var(--s6)}
+  .serve p{color:#e3ecdc}
+  .clients{display:flex;flex-wrap:wrap;gap:var(--s2)}
+  .clients span{border:1.5px solid #9fbf8f;padding:var(--s2) var(--s4);border-radius:999px;font-weight:600}
+  .facts{display:grid;gap:var(--s4);margin:0}
+  .facts div{border-top:1px solid #3d6442;padding-top:var(--s3)}
+  .facts dt{font-weight:700;color:var(--sun)}
+  .facts dd{margin:var(--s1) 0 0;color:#e3ecdc}
+
+  /* why */
+  .why ol{list-style:none;counter-reset:w;margin:0;padding:0;display:grid;gap:var(--s4)}
+  .why li{counter-increment:w;display:grid;grid-template-columns:48px 1fr;gap:var(--s3);align-items:start;font-size:1.1rem}
+  .why li::before{content:counter(w);font-family:var(--serif);font-weight:800;font-size:1.6rem;color:var(--leaf);line-height:1}
+
+  /* contact */
+  .contact{background:var(--paper-2)}
+  .contact .wrap{display:grid;gap:var(--s6)}
+  .big-phone{font-family:var(--serif);font-weight:800;font-size:clamp(2rem,8vw,3.2rem);text-decoration:none;color:var(--forest);display:inline-block;line-height:1.1}
+  .contact dl{margin:var(--s4) 0 0;display:grid;gap:var(--s3)}
+  .contact dt{font-weight:700}
+  .contact dd{margin:0;color:var(--muted)}
+  .contact a.mail{color:var(--forest);font-weight:600}
+
+  footer{background:#142a18;color:#c9d8c2;padding:var(--s6) 0 110px;font-size:.95rem}
+  footer .wrap{display:grid;gap:var(--s2)}
+  footer b{color:var(--white);font-family:var(--serif)}
+  .concept{margin-top:var(--s3);font-size:.82rem;color:#9fb597}
+
+  /* sticky mobile CTA */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--white);border-top:1px solid var(--line);padding:10px var(--s4) calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:10px;box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+  .sticky a{min-height:50px;display:flex;align-items:center;justify-content:center;border-radius:var(--r);font-weight:700;text-decoration:none}
+  .sticky .c1{background:var(--forest);color:var(--white)}
+  .sticky .c2{background:var(--sun);color:#1d2a12}
+
+  @media (min-width:760px){
+    .top nav{display:flex}
+    .top .call{display:inline-flex;min-height:44px}
+    .hero .wrap{grid-template-columns:1.3fr .7fr;align-items:center;padding-top:var(--s8);padding-bottom:var(--s8)}
+    .promises ul{grid-template-columns:repeat(4,1fr)}
+    .groups{grid-template-columns:1.2fr .8fr;gap:var(--s8)}
+    .serve .wrap{grid-template-columns:1fr 1fr}
+    .why ol{grid-template-columns:1fr 1fr;column-gap:var(--s7)}
+    .contact .wrap{grid-template-columns:1fr 1fr}
+    .sticky{display:none}
+    footer{padding-bottom:var(--s6)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Magic Touch Tree Care, home">
+      <svg viewBox="0 0 64 76" aria-hidden="true">
+        <path d="M32 2C15 2 4 15 4 31c0 17 12 29 28 29s28-12 28-29C60 15 49 2 32 2z" fill="#2f6b2a" stroke="#cfe0c4" stroke-width="2"/>
+        <path d="M32 14v40" stroke="#e8dcc0" stroke-width="4" stroke-linecap="round"/>
+        <path d="M32 30l-10-8M32 30l10-8M32 40l-12-7M32 40l12-7" stroke="#e8dcc0" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="22" cy="20" r="4" fill="#f2c230"/><circle cx="32" cy="15" r="4" fill="#f2c230"/><circle cx="42" cy="20" r="4" fill="#f2c230"/>
+        <circle cx="17" cy="30" r="4" fill="#8fbf4a"/><circle cx="47" cy="30" r="4" fill="#8fbf4a"/>
+        <circle cx="20" cy="41" r="4" fill="#8fbf4a"/><circle cx="44" cy="41" r="4" fill="#8fbf4a"/>
+        <path d="M24 66c0-6 4-9 8-9s8 3 8 9" fill="#f2c230"/>
+      </svg>
+      <span><b>Magic Touch Tree Care</b><span>Norco, California</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#why">Why choose us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sun call" href="tel:9517371203">Call 951-737-1203</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Tree care in Norco and Southern California</p>
+        <h1>Enhancing the beauty of your trees</h1>
+        <p class="lead">Magic Touch Tree Care handles tree trimming, removal, stump grinding and landscaping for residential, commercial, HOA and industrial clients. No job is too small or too big.</p>
+        <div class="hero-cta">
+          <a class="btn btn-sun" href="tel:9517371203">Call 951-737-1203</a>
+          <a class="btn btn-ghost" href="mailto:magictouchtreecare@yahoo.com">Email for a free estimate</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>License No. 889459</b></span>
+          <span>Licensed, bonded and insured</span>
+          <span>English and Spanish</span>
+        </div>
+      </div>
+      <div class="canopy" aria-hidden="true">
+        <svg viewBox="0 0 320 320">
+          <circle cx="160" cy="160" r="150" fill="#274d2c"/>
+          <path d="M160 60v210" stroke="#e8dcc0" stroke-width="12" stroke-linecap="round"/>
+          <path d="M160 140L110 100M160 140l50-40M160 190L95 150M160 190l65-40M160 235l-45-30M160 235l45-30" stroke="#e8dcc0" stroke-width="8" stroke-linecap="round"/>
+          <g fill="#f2c230">
+            <circle cx="160" cy="62" r="15"/><circle cx="118" cy="78" r="15"/><circle cx="202" cy="78" r="15"/>
+            <circle cx="86" cy="112" r="15"/><circle cx="234" cy="112" r="15"/>
+          </g>
+          <g fill="#8fbf4a">
+            <circle cx="70" cy="156" r="16"/><circle cx="250" cy="156" r="16"/>
+            <circle cx="82" cy="200" r="16"/><circle cx="238" cy="200" r="16"/>
+            <circle cx="112" cy="236" r="16"/><circle cx="208" cy="236" r="16"/>
+            <circle cx="140" cy="104" r="14"/><circle cx="182" cy="104" r="14"/>
+            <circle cx="124" cy="150" r="14"/><circle cx="196" cy="150" r="14"/>
+            <circle cx="136" cy="196" r="14"/><circle cx="184" cy="196" r="14"/>
+          </g>
+          <path d="M118 282c0-22 18-34 42-34s42 12 42 34z" fill="#f2c230"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="promises">
+    <ul>
+      <li>Free estimates</li>
+      <li>Guarantee on all work performed</li>
+      <li>Senior discounts</li>
+      <li>Locally owned</li>
+    </ul>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Tree and landscaping services</h2>
+        <p>Quality commercial and residential tree care, from a single palm to lot and hill cleanups for fire regulation.</p>
+      </div>
+      <div class="groups">
+        <div class="group">
+          <h3>Tree care</h3>
+          <ul class="svc">
+            <li>Professional tree trimming</li>
+            <li>Crown reduction and tree pruning</li>
+            <li>Tree removal</li>
+            <li>Palm tree skinning, trimming and removal</li>
+            <li>Power stump grinding</li>
+            <li>Tree planting</li>
+            <li>Lot and hill cleanups for fire regulation</li>
+          </ul>
+        </div>
+        <div class="group land">
+          <h3>Landscaping</h3>
+          <ul class="svc">
+            <li>Landscaping</li>
+            <li>Sod removal and installation</li>
+            <li>Sprinkler irrigation system installation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="serve">
+    <div class="wrap">
+      <div>
+        <h2>Who we work for</h2>
+        <p>We provide tree and landscaping services for residential, commercial, HOA and industrial clients across Southern California.</p>
+        <div class="clients"><span>Residential</span><span>Commercial</span><span>HOA</span><span>Industrial</span></div>
+      </div>
+      <dl class="facts">
+        <div><dt>Service area</dt><dd>Riverside County, Orange County, San Bernardino County and surrounding areas.</dd></div>
+        <div><dt>Languages</dt><dd>Our staff can speak English and Spanish.</dd></div>
+        <div><dt>Payment</dt><dd>We accept cash and check payments.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-head"><h2>Why choose our tree care company</h2></div>
+      <ol>
+        <li>We are a licensed, bonded and insured tree care company.</li>
+        <li>We have more than 20 years of industry experience.</li>
+        <li>We offer a guarantee on all work performed.</li>
+        <li>We provide free estimates, warranties and senior discounts.</li>
+        <li>We take pride in being a locally owned business.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Contact our tree care experts</h2>
+        <p>Call or email with questions about your trees. Our staff is glad to answer them, in English or Spanish.</p>
+        <a class="big-phone" href="tel:9517371203">951-737-1203</a>
+        <p style="margin-top:12px">Toll-free: <a href="tel:8009883290">800-988-3290</a></p>
+      </div>
+      <dl>
+        <div><dt>Email</dt><dd><a class="mail" href="mailto:magictouchtreecare@yahoo.com">magictouchtreecare@yahoo.com</a></dd></div>
+        <div><dt>Location</dt><dd>Norco, CA 92860</dd></div>
+        <div><dt>License</dt><dd>No. 889459</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Magic Touch Tree Care</b>
+    <span>Norco, CA 92860 | 951-737-1203 | License No. 889459</span>
+    <span class="concept">Redesign concept by ClickFrame. Not the official website.</span>
+  </div>
+</footer>
+
+<div class="sticky" role="region" aria-label="Quick contact">
+  <a class="c1" href="tel:9517371203">Call now</a>
+  <a class="c2" href="mailto:magictouchtreecare@yahoo.com">Free estimate</a>
+</div>
+</body>
+</html>

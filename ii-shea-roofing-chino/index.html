@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>II Shea Roofing | Residential, Commercial and Industrial Roofing in Chino, CA</title>
+<meta name="description" content="Redesign concept for II Shea Roofing, Chino, CA. All types of roofing since 1988. Free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* MASTER tokens: II Shea Roofing. Brand blue sampled from their site text color #2A86A6 */
+  :root{
+    --blue:#2a86a6;
+    --blue-deep:#1b5d75;
+    --blue-ink:#123f50;
+    --sky:#e6f1f5;
+    --tile:#a8503a;        /* clay tile accent */
+    --tile-deep:#823c2a;
+    --slate:#2b3134;
+    --ink:#1f2528;
+    --muted:#4f5a5f;
+    --line:#d3dde1;
+    --paper:#f5f7f7;
+    --white:#ffffff;
+    --slab:"Roboto Slab", Rockwell, Georgia, serif;
+    --sans:"Roboto", "Segoe UI", Arial, sans-serif;
+    --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px;
+    --max:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);font-size:17px;line-height:1.55}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--slab);line-height:1.12;margin:0 0 var(--s4);font-weight:700}
+  h1{font-size:clamp(2.2rem,7vw,4rem)}
+  h2{font-size:clamp(1.65rem,4.2vw,2.4rem)}
+  h3{font-size:1.2rem}
+  p{margin:0 0 var(--s4)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s5)}
+  :focus-visible{outline:3px solid var(--tile);outline-offset:3px}
+
+  header.site{background:var(--white);border-bottom:4px solid var(--blue)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:76px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand svg{width:54px;height:44px;flex:none}
+  .brand b{font-family:var(--slab);font-size:1.25rem;color:var(--blue-deep);display:block;line-height:1}
+  .brand small{display:block;font-size:.78rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+  nav.main{display:none;gap:var(--s5)}
+  nav.main a{text-decoration:none;font-weight:700;color:var(--slate)}
+  .btn.desk-call{display:none}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 var(--s5);font-weight:700;text-decoration:none;font-size:1.05rem;border:2px solid transparent;transition:background-color .18s ease}
+  .btn-tile{background:var(--tile);color:var(--white)}
+  .btn-tile:hover{background:var(--tile-deep)}
+  .btn-white{background:var(--white);color:var(--blue-ink)}
+  .btn-blue{background:var(--blue-deep);color:var(--white)}
+
+  /* hero: solid blue with a shingle-course edge drawn in CSS */
+  .hero{background:var(--blue-deep);color:var(--white);position:relative}
+  .hero .wrap{display:grid;gap:var(--s6);padding-top:var(--s6);padding-bottom:var(--s7)}
+  .hero .since{display:inline-block;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem;color:#bfe0ea;margin-bottom:var(--s3)}
+  .hero p.lead{font-size:1.15rem;color:#e4f0f4;max-width:36em}
+  .cta-row{display:flex;flex-wrap:wrap;gap:var(--s3)}
+  .rating{margin-top:var(--s5);font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .rating .stars{color:#f3c35b;letter-spacing:1px}
+  .courses{position:absolute;left:0;right:0;bottom:-1px;height:22px;background:
+    radial-gradient(circle at 20px 22px, var(--white) 20px, transparent 21px) 0 0/40px 22px repeat-x;}
+  .estimate{background:var(--white);color:var(--ink);padding:var(--s5);border-top:6px solid var(--tile)}
+  .estimate h2{font-size:1.35rem;margin-bottom:var(--s2)}
+  .estimate .ph{display:block;font-family:var(--slab);font-weight:700;font-size:1.7rem;text-decoration:none;color:var(--blue-deep);line-height:1.25}
+  .estimate small{color:var(--muted)}
+
+  section{padding:var(--s7) 0}
+  .sec-head{max-width:44em;margin-bottom:var(--s6)}
+  .sec-head p{color:var(--muted)}
+
+  /* roof types as a material schedule */
+  .materials{background:var(--paper)}
+  .mat{list-style:none;margin:0;padding:0;display:grid;border-top:2px solid var(--slate)}
+  .mat li{display:grid;grid-template-columns:44px 1fr;gap:var(--s3);align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.1rem;font-weight:500}
+  .sw{width:44px;height:30px;border:1px solid rgba(0,0,0,.18);display:block}
+  .sw.comp{background:repeating-linear-gradient(0deg,#4a4f52 0 9px,#3a3f42 9px 10px),#4a4f52}
+  .sw.tile{background:repeating-linear-gradient(90deg,#a8503a 0 12px,#8d412e 12px 14px)}
+  .sw.wood{background:repeating-linear-gradient(90deg,#8a6a45 0 10px,#745737 10px 12px)}
+  .sw.synth{background:repeating-linear-gradient(90deg,#6b5a4a 0 14px,#584a3d 14px 16px)}
+  .sw.slate{background:repeating-linear-gradient(90deg,#4d5a63 0 13px,#3f4a52 13px 15px)}
+  .sw.tar{background:#232323}
+  .sw.torch{background:repeating-linear-gradient(45deg,#3b3b3b 0 6px,#2c2c2c 6px 12px)}
+  .sw.metal{background:repeating-linear-gradient(90deg,#9aa6ac 0 8px,#7f8c92 8px 10px)}
+
+  /* work types */
+  .jobs{display:grid;gap:var(--s5)}
+  .job{padding:var(--s5) 0 0;border-top:5px solid var(--blue)}
+  .job p{color:var(--muted);margin:0}
+
+  /* standards */
+  .standards{background:var(--blue-ink);color:var(--white)}
+  .standards .wrap{display:grid;gap:var(--s6)}
+  .standards ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}
+  .standards li{padding-left:28px;position:relative;font-size:1.08rem}
+  .standards li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;background:var(--tile);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+  .cleanup{border-left:5px solid var(--tile);padding:var(--s3) 0 var(--s3) var(--s5);font-family:var(--slab);font-size:clamp(1.2rem,3vw,1.6rem);line-height:1.35;margin:0}
+
+  .review figure{margin:0;max-width:48em}
+  .review blockquote{margin:0 0 var(--s4);font-family:var(--slab);font-weight:500;font-size:clamp(1.2rem,3vw,1.6rem);line-height:1.4;color:var(--slate)}
+  .review figcaption{color:var(--muted);font-size:.95rem}
+  .review .stars{color:#c98a12;letter-spacing:1px}
+
+  .contact{background:var(--paper)}
+  .contact .wrap{display:grid;gap:var(--s6)}
+  .contact dl{margin:0;display:grid;gap:var(--s3)}
+  .contact dt{font-weight:700;color:var(--blue-deep)}
+  .contact dd{margin:0}
+  .contact dd a{font-weight:700;text-decoration:none;font-size:1.2rem}
+
+  footer{background:var(--slate);color:#d3dcde;padding:var(--s6) 0 110px;font-size:.95rem}
+  footer b{color:var(--white);font-family:var(--slab)}
+  footer .wrap{display:grid;gap:8px}
+  .concept{font-size:.82rem;color:#a3b1b5;margin-top:8px}
+
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--white);border-top:1px solid var(--line);padding:10px var(--s4) calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:10px;box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+  .sticky a{min-height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+  .sticky .c1{background:var(--tile);color:var(--white)}
+  .sticky .c2{background:var(--blue-deep);color:var(--white)}
+
+  @media (min-width:780px){
+    nav.main{display:flex}
+    .btn.desk-call{display:inline-flex;min-height:44px}
+    .hero .wrap{grid-template-columns:1.3fr .7fr;align-items:center;padding-top:var(--s8);padding-bottom:calc(var(--s8) + 10px)}
+    .mat{grid-template-columns:1fr 1fr;column-gap:var(--s7)}
+    .jobs{grid-template-columns:repeat(3,1fr);gap:var(--s6)}
+    .standards .wrap{grid-template-columns:1fr 1fr;align-items:center}
+    .contact .wrap{grid-template-columns:1fr 1fr}
+    .sticky{display:none}
+    footer{padding-bottom:var(--s6)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="II Shea Roofing, home">
+      <svg viewBox="0 0 54 44" aria-hidden="true"><path d="M3 24L27 4l24 20" fill="none" stroke="#2a86a6" stroke-width="5" stroke-linejoin="round"/><path d="M10 24v16h34V24" fill="#e6f1f5" stroke="#1b5d75" stroke-width="2"/><rect x="23" y="29" width="8" height="11" fill="#a8503a"/></svg>
+      <span><b>II Shea Roofing</b><small>Chino, California</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#materials">Roof types</a>
+      <a href="#standards">Our standards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-tile desk-call" href="tel:9095914463">Free estimates: 909-591-4463</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="since">Roofing since 1988</p>
+        <h1>All types of roofing for homes, businesses and industrial buildings</h1>
+        <p class="lead">II Shea Roofing provides roofing service for new construction, replacement roofing and repairs, for all your residential, commercial and industrial roofing needs.</p>
+        <div class="cta-row">
+          <a class="btn btn-tile" href="tel:9095914463">Call for a free estimate</a>
+          <a class="btn btn-white" href="tel:9095963993">909-596-3993</a>
+        </div>
+        <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.7★ · 35 reviews</span></div>
+      </div>
+      <aside class="estimate">
+        <h2>Free estimates</h2>
+        <a class="ph" href="tel:9095914463">909-591-4463</a>
+        <a class="ph" href="tel:9095963993">909-596-3993</a>
+        <small>Lic. #565595</small>
+      </aside>
+    </div>
+    <div class="courses" aria-hidden="true"></div>
+  </section>
+
+  <section id="materials" class="materials">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>We install all types of roofing</h2>
+        <p>Top quality installation of all types of roofing for residential, commercial and industrial buildings, plus expert leak repair.</p>
+      </div>
+      <ul class="mat">
+        <li><span class="sw comp" aria-hidden="true"></span>Composition shingles</li>
+        <li><span class="sw tile" aria-hidden="true"></span>Concrete and clay tile</li>
+        <li><span class="sw wood" aria-hidden="true"></span>Wood shake and wood shingles</li>
+        <li><span class="sw synth" aria-hidden="true"></span>Synthetic shake and slate</li>
+        <li><span class="sw slate" aria-hidden="true"></span>Authentic slate</li>
+        <li><span class="sw tar" aria-hidden="true"></span>Hot tar</li>
+        <li><span class="sw torch" aria-hidden="true"></span>Torch</li>
+        <li><span class="sw metal" aria-hidden="true"></span>All types of metal roofs</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2>Residential and commercial roofs</h2></div>
+      <div class="jobs">
+        <div class="job"><h3>New construction</h3><p>Roofing for new residential, commercial and industrial buildings.</p></div>
+        <div class="job"><h3>Replacement roofing</h3><p>Since 1988, top quality roof installations and guaranteed roof repairs.</p></div>
+        <div class="job"><h3>Repairs and leak repair</h3><p>Expert leak repair. We identify existing problems with the current roof system and expectations for the new roof system.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="standards" id="standards">
+    <div class="wrap">
+      <div>
+        <h2>How we work</h2>
+        <ul>
+          <li>We use only quality components in the roof assembly, for longevity.</li>
+          <li>We use only bonded employees and equipment that is fully insured.</li>
+          <li>We meet current building codes and manufacturers' recommendations.</li>
+          <li>Well experienced with large commercial roofing projects, with high production and high quality standards.</li>
+          <li>We contribute to roof design and performance.</li>
+        </ul>
+      </div>
+      <p class="cleanup">"Clean up is of the utmost importance, leaving the job immaculate as if we were never there, except with a new beautiful roof."</p>
+    </div>
+  </section>
+
+  <section class="review">
+    <div class="wrap">
+      <div class="sec-head"><h2>Customer review</h2></div>
+      <figure>
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"II Shae Roofing did an amazing job on our house. The roof looks perfect and the workmanship is on point. These guys showed up everyday, on time, and worked fast and efficiently to make sure everything was done correctly and I couldn't be happier with the results. Joe Shae (the owner) is very knowledgeable, professional, and will provide you with the best customer service and a reasonable price. I definitely recommend this company."</blockquote>
+        <figcaption>Customer review via BestProsInTown</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Contact II Shea Roofing</h2>
+        <p>Call for a free estimate on a new roof, a replacement or a repair.</p>
+        <a class="btn btn-tile" href="tel:9095914463">Call 909-591-4463</a>
+      </div>
+      <dl>
+        <div><dt>Office</dt><dd><a href="tel:9095914463">909-591-4463</a></dd></div>
+        <div><dt>Second line</dt><dd><a href="tel:9095963993">909-596-3993</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:joe@iishearoofing.com">joe@iishearoofing.com</a></dd></div>
+        <div><dt>Address</dt><dd>5655 Juniper St., Chino, CA 91710</dd></div>
+        <div><dt>License</dt><dd>Lic. #565595</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>II Shea Roofing</b>
+    <span>5655 Juniper St., Chino, CA 91710 | Lic. #565595</span>
+    <span class="concept">Redesign concept by ClickFrame. Not the official website.</span>
+  </div>
+</footer>
+
+<div class="sticky" role="region" aria-label="Quick contact">
+  <a class="c1" href="tel:9095914463">Call 909-591-4463</a>
+  <a class="c2" href="tel:9095963993">909-596-3993</a>
+</div>
+</body>
+</html>
