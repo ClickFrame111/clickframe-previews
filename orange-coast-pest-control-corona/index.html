@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Orange Coast Pest Control, Corona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green: #1e5a32;
+  --green-deep: #143d22;
+  --leaf: #e7f0e4;
+  --orange: #e39a12;
+  --paper: #f7f6f1;
+  --ink: #1c241c;
+  --muted: #4e5a4e;
+  --line: #d5ddd2;
+  --white: #ffffff;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Source Sans 3", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.55; padding-bottom: 5.4rem; }
+a { color: inherit; }
+.wrap { width: min(70rem, calc(100% - 2rem)); margin-inline: auto; }
+header { background: var(--white); border-bottom: 3px solid var(--green); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 0.8rem 0; }
+.logo { display: flex; align-items: center; gap: 0.55rem; text-decoration: none; font-weight: 700; }
+.logo svg { width: 2.3rem; height: 2.3rem; }
+.logo span { line-height: 1.05; }
+.logo small { display: block; font-weight: 600; color: var(--green); letter-spacing: 0.08em; font-size: 0.72rem; }
+.rating { text-align: right; font-size: 0.84rem; color: var(--muted); }
+.rating strong { display: block; color: var(--ink); font-size: 0.98rem; }
+.hero { background: var(--green-deep); color: #f4f7f2; padding: 2.6rem 0 2.4rem; }
+.tag { color: var(--orange); font-weight: 700; margin: 0 0 0.6rem; }
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.3rem, 8vw, 4.4rem); line-height: 1.02; margin: 0 0 0.9rem; max-width: 14ch; }
+.hero p { max-width: 36rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0.55rem 1rem; text-decoration: none; font-weight: 700; }
+.btn-o { background: var(--orange); color: #1c241c; }
+.btn-l { border: 1px solid #d5e4d4; color: #f4f7f2; }
+section { padding: 2.5rem 0; }
+h2 { font-family: var(--serif); font-size: clamp(1.8rem, 4.5vw, 2.7rem); margin: 0 0 0.8rem; line-height: 1.1; }
+.checks { list-style: none; padding: 0; margin: 1rem 0 0; }
+.checks li { padding: 0.75rem 0 0.75rem 1.8rem; border-bottom: 1px solid var(--line); position: relative; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 1.05rem; width: 0.7rem; height: 0.7rem; background: var(--green); }
+.split { display: grid; gap: 1.5rem; }
+.pests { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--line); }
+.pests span { padding: 0.55rem 0.2rem; border-bottom: 1px solid var(--line); }
+.areas { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+.areas b { font-weight: 600; border-bottom: 2px solid var(--orange); padding-bottom: 0.1rem; }
+.quote { background: var(--leaf); padding: 1.2rem 1.1rem; margin: 0; }
+.quote p { margin: 0 0 0.5rem; font-family: var(--serif); font-size: 1.25rem; }
+.quote footer { color: var(--muted); }
+footer.site { background: var(--green-deep); color: #e7efe6; padding: 1.6rem 0 2rem; }
+.credit { font-size: 0.75rem; opacity: 0.8; }
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; background: var(--orange); padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); }
+.sticky a { display: flex; min-height: 2.8rem; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; color: #1c241c; }
+@media (min-width: 820px) {
+  body { padding-bottom: 0; }
+  .sticky { display: none; }
+  .split { grid-template-columns: 1.1fr 0.9fr; }
+  .pests { grid-template-columns: 1fr 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="16" fill="#e39a12"/><path d="M24 8c6 4 8 8 8 12-4-2-8-2-8-2s-4 0-8 2c0-4 2-8 8-12z" fill="#1e5a32"/><path d="M18 6c2 3 3 5 2 8" stroke="#1e5a32" stroke-width="1.6" fill="none"/></svg>
+      <span>Orange Coast<small>PEST CONTROL</small></span>
+    </a>
+    <p class="rating"><strong>4.3★ · 46 reviews</strong>Corona, CA</p>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="tag">Tough on pests. Easy on the environment.</p>
+      <h1>Guaranteed pest control for Corona homes</h1>
+      <p>Orange Coast Pest Control offers commercial and residential insect control in Corona, and serves Riverside and Orange County communities.</p>
+      <div class="actions">
+        <a class="btn btn-o" href="tel:+19515201155">Call (951) 520-1155</a>
+        <a class="btn btn-l" href="#pests">Pests we treat</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>How a visit starts</h2>
+        <p>Service begins with an initial visit. The team examines, identifies, and treats existing infestations, and looks for nesting sites, entry points, and harborage areas.</p>
+        <ul class="checks">
+          <li>Residential and commercial service</li>
+          <li>100% satisfaction guarantee</li>
+          <li>Products described as natural and safe, with no harsh pesticides</li>
+          <li>Regular treatments for windows, doors, foundation, eaves, garage, and yard</li>
+        </ul>
+      </div>
+      <blockquote class="quote">
+        <p>Love Orange Coast Pest Control. Been using them for a while now and couldn't be happier. Great with their call backs. Haven't had an issue with pests since they started.</p>
+        <footer>Stacy D., Lake Elsinore, CA, from the company website</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="pests" style="padding-top:0">
+    <div class="wrap">
+      <h2>Pests they list</h2>
+      <div class="pests">
+        <span>Cockroach</span><span>Bed bug</span><span>Cricket</span><span>Mouse</span><span>Bee</span><span>Norway rat</span><span>Argentine ant</span><span>Ant</span><span>Snail</span><span>Flea</span><span>Silverfish</span><span>Pillbugs</span><span>Wasp</span><span>Centipede</span><span>Earwig</span><span>House spider</span><span>Brown recluse</span><span>Black widow</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Service areas</h2>
+      <div class="areas"><b>Corona</b><b>Riverside</b><b>Anaheim</b><b>Irvine</b></div>
+      <p>1485 Pomona Rd H, Corona, CA 92882</p>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Orange Coast Pest Control<br>1485 Pomona Rd H, Corona, CA 92882<br><a href="tel:+19515201155">(951) 520-1155</a></p>
+    <p class="credit">Redesign concept by ClickFrame</p>
+  </div>
+</footer>
+<div class="sticky"><a href="tel:+19515201155">Call (951) 520-1155</a></div>
+</body>
+</html>
