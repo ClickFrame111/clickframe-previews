@@ -55,8 +55,12 @@ h2.sec { font-family: var(--cond); text-transform: uppercase; font-size: clamp(2
 .services { list-style: none; margin: 0; padding: 0; columns: 1; }
 .services li { background: var(--white); border: 1px solid var(--line); padding: 0.75rem 0.85rem; margin: 0 0 0.5rem; break-inside: avoid; font-weight: 600; }
 .note { color: var(--muted); max-width: 42rem; }
-.slot { border: 1px dashed var(--teal); background: white; padding: 1rem; margin-top: 1rem; }
-.slot strong { display: block; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal-deep); }
+.customer { background: var(--teal-deep); color: var(--white); padding: 2.3rem 0; }
+.customer h2 { font-family: var(--cond); text-transform: uppercase; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 0.8rem; }
+.customer blockquote { margin: 0; max-width: 48rem; }
+.customer blockquote p { margin: 0 0 0.9rem; font-size: clamp(1.2rem, 4vw, 1.65rem); line-height: 1.4; }
+.customer footer { color: var(--white); font-size: 0.95rem; }
+.customer footer a { color: var(--white); text-underline-offset: 0.15em; }
 footer.site { background: var(--ink); color: #e7eef0; padding: 1.5rem 0 2rem; }
 .credit { font-size: 0.75rem; opacity: 0.8; }
 .sticky { position: fixed; left: 0; right: 0; bottom: 0; background: var(--teal-deep); padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); }
@@ -117,9 +121,14 @@ footer.site { background: var(--ink); color: #e7eef0; padding: 1.5rem 0 2rem; }
       <li>Carpet protectant</li>
     </ul>
     <p class="note">Truck-mounted equipment is used for carpet, tile, and grout. Call for a free estimate.</p>
-    <div class="slot">
-      <strong>Review slot</strong>
-      <p>Placeholder for a published customer review. A customer review can be added here.</p>
+  </section>
+  <section class="customer" aria-labelledby="customer-heading">
+    <div class="wrap">
+      <h2 id="customer-heading">Customer review</h2>
+      <blockquote>
+        <p>“Moved into a new house and needed the carpets cleaned. Got some recommendations for Precision so we tried them and we did not regret it. Zack arrived on time, was professional, competent, and done in less time than we expected. The carpets looked great!”</p>
+        <footer>Michael F., <a href="https://localitybiz.com/32752986/precision-carpet-and-tile-cleaning-corona">via LocalityBiz</a></footer>
+      </blockquote>
     </div>
   </section>
 </main>

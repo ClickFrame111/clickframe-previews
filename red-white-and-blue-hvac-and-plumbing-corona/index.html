@@ -48,8 +48,11 @@ h2.sec { font-family: var(--serif); font-size: clamp(1.7rem, 4vw, 2.4rem); margi
 .offers { display: grid; gap: 0.7rem; }
 .offer { background: white; border: 1px solid var(--line); padding: 0.9rem 1rem; display: flex; justify-content: space-between; gap: 0.8rem; }
 .offer b { white-space: nowrap; }
-.slot { border: 1px dashed var(--navy); padding: 1rem; background: white; }
-.slot strong { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.customer { background: var(--white); border-top: 4px solid var(--red); padding-top: 1.8rem; }
+.customer blockquote { margin: 0; max-width: 48rem; }
+.customer blockquote p { margin: 0 0 0.9rem; font-family: var(--serif); font-size: clamp(1.25rem, 4vw, 1.8rem); line-height: 1.4; color: var(--navy); }
+.customer footer { color: var(--muted); font-size: 0.95rem; }
+.customer footer a { text-underline-offset: 0.15em; }
 footer.site { background: var(--navy); color: #eef2f7; padding: 1.5rem 0 2rem; }
 .credit { font-size: 0.75rem; opacity: 0.8; }
 .sticky { position: fixed; left: 0; right: 0; bottom: 0; background: var(--red); padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); }
@@ -111,10 +114,15 @@ footer.site { background: var(--navy); color: #eef2f7; padding: 1.5rem 0 2rem; }
         <div class="offer"><span>Whole house fan, QuiteCool</span><b>Starting at $1,495</b></div>
       </div>
       <p style="color:var(--muted); font-size:0.92rem;">The free service call is marked with an asterisk. Ask when you call for the conditions.</p>
-      <div class="slot">
-        <strong>Review slot</strong>
-        <p>Placeholder for a published customer review. A customer review can be added here.</p>
-      </div>
+    </div>
+  </section>
+  <section class="customer" aria-labelledby="customer-heading">
+    <div class="wrap">
+      <h2 class="sec" id="customer-heading">Customer review</h2>
+      <blockquote>
+        <p>“We called Red White &amp; Blue hvac because our AC was not working. They immediately sent out Ryan their technician who detected and fixed the issue. Our AC works better than before. Great service. We highly recommend them.”</p>
+        <footer>Athena A., <a href="https://reviews.birdeye.com/red-white-blue-hvac-and-plumbing-167513208984015">via Birdeye</a></footer>
+      </blockquote>
     </div>
   </section>
 </main>
