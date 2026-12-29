@@ -184,14 +184,16 @@ h2 {
   margin: 0 0 0.3rem;
 }
 .person p { margin: 0; color: var(--muted); }
-.slot {
-  margin-top: var(--space-3);
-  border: 1px dashed var(--brass);
-  padding: 1rem 1.1rem;
+.client-review {
+  padding: var(--space-4) 0 var(--space-5);
   background: var(--card);
+  border-top: 1px solid var(--line);
 }
-.slot strong { display: block; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass-deep); margin-bottom: 0.3rem; }
-.slot p { margin: 0; color: var(--muted); }
+.client-review h2 { font-size: clamp(1.6rem, 4vw, 2rem); margin-bottom: var(--space-2); }
+.client-review blockquote { margin: 0; }
+.client-review blockquote p:first-child { margin: 0 0 var(--space-3); max-width: 27em; font-family: var(--serif); font-style: italic; font-size: clamp(1.65rem, 6vw, 2.6rem); line-height: 1.18; }
+.client-review .attribution { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.client-review a { text-underline-offset: 0.15em; }
 footer {
   border-top: 1px solid var(--line);
   padding: 1.6rem 0 2rem;
@@ -327,9 +329,14 @@ footer {
         <p>Stylist at Studio Z.</p>
       </article>
     </div>
-    <div class="slot">
-      <strong>Review slot</strong>
-      <p>Placeholder for a published client review.</p>
+  </section>
+<section class="client-review" aria-labelledby="client-review-heading">
+    <div class="wrap">
+      <h2 id="client-review-heading">Client review</h2>
+      <blockquote>
+        <p>“Jamie is awesome. She listens, and she understood what i requested. And most importantly, she has taste.”</p>
+        <p class="attribution">Jacqueline V., <a href="https://maps.apple.com/place?place-id=I616B18C56E84321E">via Yelp on Apple Maps</a></p>
+      </blockquote>
     </div>
   </section>
 </main>

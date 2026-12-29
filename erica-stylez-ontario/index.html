@@ -43,8 +43,12 @@ h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.9rem, 5vw, 
 .book ol { margin: 0.4rem 0 0; padding-left: 1.2rem; }
 .book li { margin: 0.3rem 0; }
 .hours p { margin: 0.2rem 0; }
-.slot { margin-top: 1.2rem; border: 1px dashed var(--rose); padding: 1rem; }
-.slot strong { display: block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); }
+.client-review { background: var(--espresso); color: var(--ivory); padding: 2.2rem 0; }
+.client-review h2 { margin-bottom: 0.7rem; }
+.client-review blockquote { margin: 0; max-width: 44rem; }
+.client-review blockquote p:first-child { margin: 0 0 0.9rem; font-family: var(--serif); font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.25; }
+.client-review .attribution { margin: 0; font-size: 0.9rem; }
+.client-review a { color: var(--ivory); text-underline-offset: 0.15em; }
 footer.site { border-top: 1px solid var(--line); padding: 1.5rem 0 2rem; color: var(--muted); }
 .credit { font-size: 0.75rem; }
 .sticky { position: fixed; left: 0; right: 0; bottom: 0; background: var(--espresso); padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom)); }
@@ -110,16 +114,21 @@ footer.site { border-top: 1px solid var(--line); padding: 1.5rem 0 2rem; color: 
           <p>Saturday: by appointment only</p>
           <p>Sunday and Monday: closed</p>
         </div>
-        <div class="slot">
-          <strong>Review slot</strong>
-          <p>Placeholder for a published client review.</p>
-        </div>
       </aside>
     </div>
   </section>
   <section class="wrap" style="padding-top:0">
     <h2>My story</h2>
     <p>I have a passion for bringing out the individuality and inner beauty of my clients through the art of styling. Whether you're looking for a simple cut or something modern and dramatic, I'm committed to giving your hair the attention it deserves.</p>
+  </section>
+<section class="client-review" aria-labelledby="client-review-heading">
+    <div class="wrap">
+      <h2 id="client-review-heading">Client review</h2>
+      <blockquote>
+        <p>“Great cut, awesome job. Erica does solid work and her input is amazing!!”</p>
+        <p class="attribution">Irma R., <a href="https://salondiscover.com/erica-stylez-91730/">via SalonDiscover</a></p>
+      </blockquote>
+    </div>
   </section>
 </main>
 <footer class="site">
