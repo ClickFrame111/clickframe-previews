@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Erica Stylez, hair stylist at Lavish Oak in Ontario. Booking is by text at (909) 851-2964. Habla Español.">
+  <meta name="theme-color" content="#2C211C">
+  <title>Erica Stylez | Ontario, CA</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/baskerville-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/karla-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/hero.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">
+        <span class="brand-text">
+          <strong>Erica Stylez</strong>
+          <small>Ontario · Habla Español</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Menu</a>
+        <a href="#why">Booking</a>
+        <a href="#area">Hours</a>
+      </nav>
+      <p class="rating"><strong>5★ · 12 reviews</strong><span>Lavish Oak</span></p>
+      <a class="btn btn-text header-call" href="sms:+19098512964">Text (909) 851-2964</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <figure class="hero-media">
+          <picture>
+            <source srcset="images/hero.webp" type="image/webp">
+            <img src="images/hero.jpg" width="1000" height="1400" alt="A stylist combing a client's wet hair during a cut.">
+          </picture>
+        </figure>
+        <div class="hero-copy">
+          <p class="kicker">Booth rental at Lavish Oak</p>
+          <h1>Hair, cut and colored, booked by text.</h1>
+          <p class="lead">Erica Stylez works at Lavish Oak, 519 N Euclid Ave, Ontario. A $75 deposit is required to book, and it is applied toward the service. Habla Español.</p>
+          <div class="hero-actions">
+            <a class="btn btn-text" href="sms:+19098512964">Text (909) 851-2964</a>
+            <a class="btn btn-ghost" href="tel:+19098512964">Call</a>
+          </div>
+        </div>
+        <form class="estimate" id="estimate-form" novalidate>
+          <p class="form-kicker">Booking note</p>
+          <h2>Write the text you would send.</h2>
+          <p class="form-note">This preview form does not send. Text <a href="sms:+19098512964">(909) 851-2964</a> with your name, the service, a current hair photo, desired photos, and a day and time.</p>
+          <label>Name <input name="name" type="text" autocomplete="name" required></label>
+          <label>Phone <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>
+            Service
+            <select name="need" required>
+              <option value="">Choose one</option>
+              <option>Women's haircut</option>
+              <option>Men's cut</option>
+              <option>Balayage or highlights</option>
+              <option>Color</option>
+              <option>Blow out or treatment</option>
+            </select>
+          </label>
+          <label>Day and time <input name="when" type="text"></label>
+          <button class="btn btn-text btn-block" type="submit">Prepare a booking text</button>
+          <p class="form-status" id="form-status" hidden tabindex="-1">This concept form does not send. Please text (909) 851-2964.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Menu</p>
+          <h2>Starting prices, as published.</h2>
+        </div>
+        <div class="menu-photos" data-reveal>
+          <figure>
+            <picture>
+              <source srcset="images/color.webp" type="image/webp">
+              <img src="images/color.jpg" width="1200" height="800" alt="A stylist applying color to a client's hair with a brush." loading="lazy">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="images/highlights.webp" type="image/webp">
+              <img src="images/highlights.jpg" width="1200" height="800" alt="Hands painting highlights onto a section of hair over foil." loading="lazy">
+            </picture>
+          </figure>
+        </div>
+        <div class="menu" data-reveal>
+          <div class="row"><span>Women's haircut</span><span>$85 starting</span></div>
+          <div class="row"><span>Men's cut</span><span>$55 starting</span></div>
+          <div class="row"><span>Balayage</span><span>$285 starting</span></div>
+          <div class="row"><span>Full balayage</span><span>$350 starting</span></div>
+          <div class="row"><span>Partial balayage</span><span>$285 starting</span></div>
+          <div class="row"><span>Full highlights</span><span>$275 starting</span></div>
+          <div class="row"><span>Baby lights</span><span>$275 starting</span></div>
+          <div class="row"><span>Mini-highlights, 5 to 10 foils</span><span>$150 starting</span></div>
+          <div class="row"><span>Full color</span><span>$175 starting</span></div>
+          <div class="row"><span>Color retouch</span><span>$110 starting</span></div>
+          <div class="row"><span>Hair extensions</span><span>$165 per hour</span></div>
+          <div class="row"><span>Brazilian Blowout</span><span>$250 starting</span></div>
+          <div class="row"><span>Perm or hair texturizing</span><span>$150 starting</span></div>
+          <div class="row"><span>Blow out and deep conditioning</span><span>$120 starting</span></div>
+          <div class="row"><span>Blow out, round brush or soft curls</span><span>$75 starting</span></div>
+          <div class="row"><span>Deep conditioning treatment</span><span>$75 starting</span></div>
+          <div class="row"><span>Men's grey blending</span><span>$80 starting</span></div>
+          <div class="row"><span>Weave partial color</span><span>$195 starting</span></div>
+          <div class="row"><span>Weave partial color, in between</span><span>$265 starting</span></div>
+          <div class="row"><span>Weave full color, in between</span><span>$325 starting</span></div>
+        </div>
+        <p class="fine" data-reveal>Send a current hair photo and a desired hair photo by text so the service can be booked. A deposit is required for all new customers. Reschedules and cancellations need 48 hours' notice, or the deposit is forfeited.</p>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap why-grid">
+        <div data-reveal>
+          <p class="eyebrow">How to book</p>
+          <h2>Text first. Deposit holds the chair.</h2>
+          <ol class="steps">
+            <li>Text (909) 851-2964.</li>
+            <li>Include your first and last name and the best number to reach you.</li>
+            <li>Say which service you want, and send a current hair photo and desired photos.</li>
+            <li>Include a day and time, and the days you are available.</li>
+            <li>A $75 deposit is required. No deposit, no appointment.</li>
+          </ol>
+          <p class="story">I have a passion for bringing out the individuality and inner beauty of my clients through the art of styling. Whether you want a simple cut or something modern and dramatic, I am committed to giving your hair the attention it deserves. My business has grown for over 15 years.</p>
+        </div>
+        <blockquote data-reveal>
+          <p class="eyebrow">Client review</p>
+          <p class="quote">“Great cut, awesome job. Erica does solid work and her input is amazing!!”</p>
+          <footer>Art Y., <a href="https://salondiscover.com/erica-stylez-91730/">via SalonDiscover</a></footer>
+          <p class="rating-note">5★ · 12 reviews, from the BestProsInTown directory.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="area" id="area">
+      <div class="wrap area-grid">
+        <div data-reveal>
+          <p class="eyebrow">Studio and hours</p>
+          <h2>Tuesday to Friday, noon to 7.</h2>
+          <p>Saturday is by appointment only. Sunday and Monday are closed. Text to confirm a Saturday chair.</p>
+        </div>
+        <div class="area-card" data-reveal>
+          <p><strong>Erica Stylez</strong></p>
+          <p>Lavish Oak<br>519 N Euclid Ave<br>Ontario, CA 91762</p>
+          <p><a href="sms:+19098512964">Text (909) 851-2964</a></p>
+          <p><a href="tel:+19098512964">Call (909) 851-2964</a></p>
+          <p><a href="mailto:ericastylez19@gmail.com">ericastylez19@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="contact">
+      <div class="wrap final-grid" data-reveal>
+        <div>
+          <p class="eyebrow">Book by text</p>
+          <h2>Send the photos with the request.</h2>
+          <p>Text (909) 851-2964. Include your name, the service, hair photos, and a day and time.</p>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-text" href="sms:+19098512964">Text (909) 851-2964</a>
+          <a class="btn btn-ghost" href="tel:+19098512964">Call</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Erica Stylez</p>
+        <p>Hair stylist. Booth rental at Lavish Oak, Ontario. Habla Español.</p>
+      </div>
+      <div>
+        <p>519 N Euclid Ave<br>Ontario, CA 91762</p>
+        <p><a href="sms:+19098512964">(909) 851-2964</a></p>
+      </div>
+      <div>
+        <p>5★ · 12 reviews</p>
+        <p class="credit">Redesign concept by ClickFrame.</p>
+        <p class="credit">Photos are licensed stock from Pexels, not photos of Erica or her clients.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" role="region" aria-label="Text or call Erica Stylez">
+    <a class="sticky-text" href="sms:+19098512964">Text</a>
+    <a class="sticky-call" href="tel:+19098512964">Call</a>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
